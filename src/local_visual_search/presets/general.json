@@ -1,0 +1,28 @@
+{
+  "name": "general",
+  "description": "General-purpose photography and video tagging (shot framing, setting, lighting, subject).",
+  "neutral_labels": ["neutral", "other"],
+  "groups": {
+    "shot_type": {
+      "talking_head": "a person looking at and talking directly to the camera",
+      "action_candid": "people actively working, moving, or doing an activity in a candid shot",
+      "closeup_detail": "a close-up macro or tight detail shot of an object, texture, or hands working",
+      "wide_establishing": "a wide angle or aerial establishing shot showing a full scene, building, or landscape",
+      "graphic_or_text": "a promotional graphic, slide, logo, screenshot, or social media post with text overlay",
+      "other": "a general photo or video frame without a distinctive framing style"
+    },
+    "setting": {
+      "outdoor_daylight": "an outdoor scene shot outside in natural daylight",
+      "indoor_interior": "an indoor room, office, shop, studio, or building interior",
+      "vehicle_or_street": "a street scene, driveway, road, or vehicle",
+      "neutral": "a plain backdrop, graphic, or unidentifiable setting"
+    },
+    "subject": {
+      "people_portrait": "a photo featuring a person, portrait, or group of people as the main subject",
+      "product_or_object": "a focused photo of a product, tool, equipment, food, or physical item",
+      "building_or_property": "a residential house, commercial building, yard, or architectural structure",
+      "nature_or_scenery": "nature, sky, landscape, trees, water, or outdoor scenery",
+      "other": "an abstract graphic, logo, or miscellaneous subject"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "real-estate",
+  "description": "Zero-shot tags for property listings, architecture, interiors, and walkthrough videos.",
+  "neutral_labels": ["other", "neutral"],
+  "groups": {
+    "space": {
+      "exterior_front": "the front exterior facade, driveway, and curb appeal of a residential house or building",
+      "backyard_or_pool": "a backyard, patio, outdoor entertaining deck, garden, or swimming pool",
+      "living_room": "a bright living room, lounge, or open-plan family area inside a home",
+      "kitchen_dining": "a modern kitchen with countertops, cabinetry, island bench, or dining area",
+      "bedroom_bathroom": "a bedroom, ensuite, or tiled bathroom interior",
+      "aerial_or_view": "an aerial drone photo showing the neighborhood, property block, or scenic view",
+      "other": "a floorplan, agent portrait, logo, or miscellaneous frame"
+    },
+    "shot_type": {
+      "agent_talking_head": "a real estate agent or presenter speaking directly to camera during a walkthrough",
+      "wide_architectural": "a wide-angle architectural interior or exterior real estate photograph",
+      "detail_feature": "a close-up of fixtures, finishes, stone countertops, or architectural details",
+      "graphic_or_floorplan": "a floorplan diagram, map, listing card, or branded graphic"
+    },
+    "lighting": {
+      "bright_daylight": "bright natural daylight with blue sky or sunlit rooms",
+      "twilight_dusk": "twilight or dusk exterior shot with warm interior lights glowing against a dark blue sky",
+      "neutral": "standard indoor lighting or graphic"
+    }
+  }
+}

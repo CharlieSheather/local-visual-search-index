@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local search indexes & generated artifacts
+.lvsi/
+*.db
+*.db-shm
+*.db-wal
+*.f16
+*.f16.tmp
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

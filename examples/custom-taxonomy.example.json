@@ -1,0 +1,31 @@
+{
+  "name": "auto-detailing",
+  "description": "Example custom taxonomy for an automotive detailing or paint correction business.",
+  "neutral_labels": ["neutral", "other"],
+  "before_after": {
+    "group": "condition",
+    "before_label": "dirty_before",
+    "after_label": "glossy_after",
+    "split_label": "50_50_split"
+  },
+  "groups": {
+    "condition": {
+      "dirty_before": "a dirty car exterior or stained car interior with dust, mud, swirl marks, or grime before detailing",
+      "glossy_after": "a spotless freshly detailed glossy mirror-finish car exterior or clean interior looking brand new",
+      "50_50_split": "a 50/50 taped paint correction or interior cleaning split showing dull dirty side next to glossy clean side",
+      "neutral": "a general garage, team, or tool photo without obvious before-or-after contrast"
+    },
+    "area": {
+      "exterior_paint": "a car body panel, hood, bumper, or full exterior vehicle shot",
+      "interior_cabin": "car seats, dashboard, steering wheel, carpets, or interior cabin detailing",
+      "wheels_tires": "close-up of car alloy wheels, brake calipers, or freshly dressed tires",
+      "other": "logo, shop signage, products, or person talking without a specific car section"
+    },
+    "shot_type": {
+      "talking_head": "a detailer or shop owner talking directly to the camera",
+      "action_process": "foam cannon washing, machine polishing, vacuuming, or ceramic coating in progress",
+      "closeup_detail": "close-up reflection shot of paint gloss, water beading, or leather texture",
+      "wide_showcase": "full vehicle parked outdoors or in a lit studio bay"
+    }
+  }
+}

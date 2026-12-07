@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-visual-search-index"
+version = "0.1.0"
+description = "100% local, incremental AI visual & spoken-transcript search index for large photo and video libraries."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = [
+    "visual-search",
+    "siglip",
+    "whisper",
+    "sqlite",
+    "fts5",
+    "local-ai",
+    "apple-silicon",
+    "media-catalog",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.26",
+    "pillow>=10.0",
+    "pillow-heif>=0.18",
+    "torch>=2.2",
+    "open-clip-torch>=2.26",
+    "transformers>=4.40",
+    "sentencepiece>=0.2",
+    "protobuf>=4.25",
+]
+
+[project.optional-dependencies]
+mlx = [
+    "mlx-whisper>=0.4",
+]
+faster-whisper = [
+    "faster-whisper>=1.0",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+lvsi = "local_visual_search.cli:main"
+local-visual-search = "local_visual_search.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/CharlieSheather/local-visual-search-index"
+Repository = "https://github.com/CharlieSheather/local-visual-search-index"
+Issues = "https://github.com/CharlieSheather/local-visual-search-index/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+local_visual_search = ["presets/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

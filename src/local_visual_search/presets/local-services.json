@@ -1,0 +1,34 @@
+{
+  "name": "local-services",
+  "description": "Zero-shot tags for trades, home services, detailing, cleaning, landscaping, and restoration businesses — includes Before/After pair scoring.",
+  "neutral_labels": ["neutral_condition", "general_showcase", "other"],
+  "before_after": {
+    "group": "condition",
+    "before_label": "dirty_or_before",
+    "after_label": "clean_or_after",
+    "split_label": "half_done_split"
+  },
+  "groups": {
+    "condition": {
+      "dirty_or_before": "a dirty, stained, weathered, cluttered, or neglected surface or space before service or cleaning",
+      "clean_or_after": "a spotless, bright, freshly cleaned, renovated, or restored surface or space looking brand new",
+      "half_done_split": "a dramatic half-cleaned or half-finished split showing a sharp dividing line between dirty before and clean after",
+      "damaged_or_worn": "broken, cracked, rusted, leaking, peeling, or damaged materials needing repair",
+      "neutral_condition": "a normal scene, team member, or object without obvious before-or-after contrast"
+    },
+    "shot_type": {
+      "talking_head_team": "a friendly worker, tradesperson, or business owner looking and talking directly to the camera",
+      "crew_in_action": "workers in uniform actively performing hands-on work with tools or equipment",
+      "closeup_detail": "a close-up detail shot showing workmanship, texture, tools, or damage up close",
+      "wide_property_or_drone": "a wide establishing or aerial photo showing an entire house, yard, vehicle, or job site",
+      "before_after_graphic": "a side-by-side before and after comparison graphic or social media post with text",
+      "logo_or_vehicle": "a company logo, branded work van or truck, signage, or promotional flyer"
+    },
+    "work_stage": {
+      "active_work_demo": "hands-on cleaning, washing, painting, repairing, installing, or crafting in progress",
+      "inspection_or_quote": "a specialist inspecting a property, pointing out an issue, or consulting with a customer",
+      "finished_result": "a completed finished job showcased neatly with no active tools in frame",
+      "general_showcase": "a team portrait, vehicle, graphic, or general scene"
+    }
+  }
+}
